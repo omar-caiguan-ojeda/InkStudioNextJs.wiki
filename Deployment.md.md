@@ -1,4 +1,4 @@
-# 🐝 Despliegue
+# 🚀 Despliegue
 
 *InkStudio* está preparado para desplegarse en entornos de producción. Estos son los pasos básicos para el despliegue:
 
