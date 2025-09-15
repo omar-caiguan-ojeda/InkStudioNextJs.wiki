@@ -1,4 +1,4 @@
-# ✨ Contribuciones
+# 🐝 Contribuciones
 
 Agradecemos cualquier contribución que puedas realizar para mejorar *InkStudio*.  
 Si deseas contribuir, sigue estos pasos:
